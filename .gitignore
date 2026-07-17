@@ -1,0 +1,19 @@
+# Compiled executable
+server_1967
+
+# Runtime logs
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
